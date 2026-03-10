@@ -1,0 +1,50 @@
+.dashboardPage {
+    width: 100%;
+    height: 100vh;
+    background: #f4f6fb;
+    padding: 30px;
+  }
+  
+  .dashboardHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fff;
+    padding: 20px 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  }
+  
+  .dashboardHeader h1 {
+    font-size: 24px;
+    color: #4f46e5;
+    font-weight: 600;
+  }
+  
+  .logoutButton {
+    background-color: #ef4444;
+    color: white;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+  }
+  
+  .logoutButton:hover {
+    background-color: #dc2626;
+  }
+  
+  .logoutButton:disabled {
+    background-color: #fca5a5;
+    cursor: not-allowed;
+  }
+  
+  .dashboardContent {
+    margin-top: 30px;
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  }

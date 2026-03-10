@@ -1,0 +1,122 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+.LoginPage{
+  width:100%;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:#f4f6fb;
+}
+
+.loginContainer{
+  display:flex;
+  width:900px;
+  max-width:90%;
+  height:520px;
+  background:#fff;
+  border-radius:20px;
+  overflow:hidden;
+  box-shadow:0 15px 40px rgba(0,0,0,0.2);
+}
+
+.leftSide{
+  flex:1;
+  background:#eef2ff;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.leftSide img{
+  width:80%;
+  max-width:350px;
+  object-fit:contain;
+}
+
+.rightSide{
+  flex:1;
+  padding:40px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+}
+
+.heading{
+  font-size:28px;
+  font-weight:600;
+  color:#4f46e5;
+  text-align:center;
+  margin-bottom:25px;
+}
+
+.formContainer{
+  display:flex;
+  flex-direction:column;
+}
+
+.inputGroup{
+  margin-bottom:18px;
+}
+
+.passwordField{
+  position:relative;
+}
+
+.eyeIcon{
+  position:absolute;
+  right:15px;
+  top:70%;
+  transform:translateY(-50%);
+  cursor:pointer;
+  font-size:20px;
+  color:#888;
+}
+
+.input{
+  font-size:16px;
+}
+
+.rememberContainer{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:20px;
+  font-size:14px;
+}
+
+.rememberMe{
+  display:flex;
+  align-items:center;
+  gap:6px;
+}
+
+.forgotPassword{
+  cursor:pointer;
+  color:#4f46e5;
+}
+
+.signupLink{
+  text-align:center;
+  margin-top:15px;
+  font-size:14px;
+}
+
+.errorText{
+  color:red;
+  font-size:13px;
+  margin-top:5px;
+}
+
+.errorInput{
+  border:2px solid red !important;
+}
+
+.successInput{
+  border:2px solid green !important;
+}

@@ -1,0 +1,45 @@
+.signupPage{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100%;
+}
+
+.signupContainer{
+    display: flex;
+    width: 900px;
+    max-width: 90%;
+    height: 520px;
+    background: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+}
+.leftSide{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+.inputGroup{
+    display:flex;
+    flex-direction:column;
+  }
+  
+  .errorText{
+    color:red;
+    font-size:13px;
+    margin-top:5px;
+  }
+  
+  .errorInput{
+    border:2px solid red !important;
+  }
+  
+  .successInput{
+    border:2px solid green !important;
+  }
