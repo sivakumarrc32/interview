@@ -86,7 +86,7 @@ export class AuthService {
   async generateToken(userId: string) {
     try {
       const accessToken = await this.jwtService.signAsync(
-        { sub: userId },
+        { userId: userId },
         {
           secret: process.env.ACCESS_SECRET,
           expiresIn: '15m',
@@ -94,7 +94,7 @@ export class AuthService {
       );
 
       const refreshToken = await this.jwtService.signAsync(
-        { sub: userId },
+        { userId: userId },
         {
           secret: process.env.REFRESH_SECRET,
           expiresIn: '7d',

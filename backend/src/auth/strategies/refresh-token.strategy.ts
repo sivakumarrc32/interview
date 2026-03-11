@@ -29,7 +29,7 @@ export class RefreshTokenStrategy extends PassportStrategy(
     const refreshToken = req?.cookies?.refreshToken;
 
     return {
-      userId: payload.sub,
+      userId: payload.userId,
       refreshToken,
     };
   }

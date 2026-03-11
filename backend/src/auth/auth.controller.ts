@@ -72,10 +72,8 @@ export class AuthController {
   @UseGuards(AccessTokenGuard)
   @Post('logout')
   async logout(@Req() req, @Res({ passthrough: true }) res: Response) {
-    // 1. Clear the refreshToken from database
     await this.authService.logout(req.user._id);
 
-    // 2. Clear the httpOnly cookie — ONLY the server can do this
     res.clearCookie('refreshToken', {
       httpOnly: true,
       secure: false,
